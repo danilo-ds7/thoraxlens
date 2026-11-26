@@ -20,3 +20,4 @@ ENUNCIADO.md
 notebooks/*.pt
 acceso/
 .tunel.log
+.streamlit/secrets.toml

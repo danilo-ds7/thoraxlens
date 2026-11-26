@@ -10,3 +10,5 @@ pillow
 numpy
 matplotlib
 anthropic
+streamlit
+pandas
